@@ -1,44 +1,18 @@
 I am a fool.
 
+## Public GitHub projects
+
+- [DuolinTing](https://github.com/VeejaLiu/duolinting) — An intensive-listening and course-production platform.
+- [FC Career Top](https://github.com/VeejaLiu/FC-Career-Top) — An EA FC Career Mode player growth tracker.
+- [Xiaowen AI](https://github.com/VeejaLiu/xiaowen-wechat-miniprogram) — A WeChat mini program for AI-generated tattoo designs.
+- [ScienceFictionCollection](https://github.com/VeejaLiu/ScienceFictionCollection) — A Chinese-language science fiction collection.
+
+## Coding activity
+
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-3%2C187%20hrs%2041%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-663%20hrs%2044%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 ? Used in GitHub's Storage 
- > 
-> 🏆 2,740 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 17 Public Repositories 
- > 
-> 🔑 0 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                888 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
-🌆 Daytime                2025 commits        █████████░░░░░░░░░░░░░░░░   34.80 % 
-🌃 Evening                2083 commits        █████████░░░░░░░░░░░░░░░░   35.80 % 
-🌙 Night                  823 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-```
-📅 **I'm Most Productive on Thursday** 
-
-```text
-Monday                   858 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Tuesday                  860 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
-Wednesday                1035 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
-Thursday                 1229 commits        █████░░░░░░░░░░░░░░░░░░░░   21.12 % 
-Friday                   984 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.91 % 
-Saturday                 358 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
-Sunday                   495 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
-```
-
 
 📊 **This Week I Spent My Time On** 
 
@@ -58,13 +32,6 @@ VS Code                  21 hrs 36 mins      ████████░░░�
 Claude Code              4 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
 Antigravity Desktop      2 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
 Cursor                   1 hr 20 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
-
-🐱‍💻 Projects: 
-SnookerClub              57 hrs 43 mins      █████████████████████░░░░   85.42 % 
-出境规划大师                   4 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
-diet-app                 3 hrs 43 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
-Youzack                  41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-Unknown Project          24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 Operating System: 
 Windows                  51 hrs 31 mins      ███████████████████░░░░░░   76.25 % 
@@ -96,23 +63,6 @@ Grok                     32 lines            ░░░░░░░░░░░�
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.04% of changed lines were hand-edited
 ```
-
-**I Mostly Code in TypeScript** 
-
-```text
-TypeScript               7 repos             ███████████░░░░░░░░░░░░░░   43.75 % 
-Java                     3 repos             █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
-Python                   2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Vue                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-GDScript                 1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/VeejaLiu/VeejaLiu/master/assets/bar_graph.png)
-
 
  Last Updated on 08/12/2026 16:10:38 UTC
 <!--END_SECTION:waka-->
