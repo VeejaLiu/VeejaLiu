@@ -1,12 +1,5 @@
 I am a fool.
 
-## Public GitHub projects
-
-- [DuolinTing](https://github.com/VeejaLiu/duolinting) — An intensive-listening and course-production platform.
-- [FC Career Top](https://github.com/VeejaLiu/FC-Career-Top) — An EA FC Career Mode player growth tracker.
-- [Xiaowen AI](https://github.com/VeejaLiu/xiaowen-wechat-miniprogram) — A WeChat mini program for AI-generated tattoo designs.
-- [ScienceFictionCollection](https://github.com/VeejaLiu/ScienceFictionCollection) — A Chinese-language science fiction collection.
-
 ## Coding activity
 
 <!--START_SECTION:waka-->
@@ -66,6 +59,17 @@ Grok                     32 lines            ░░░░░░░░░░░�
 
  Last Updated on 08/12/2026 16:10:38 UTC
 <!--END_SECTION:waka-->
+
+### 🐱‍💻 Projects
+
+<!--START_SECTION:public-projects-->
+_Weekly hours are shown only when WakaTime links the project to a verified public repository._
+
+- [DuolinTing](https://github.com/VeejaLiu/duolinting) — An intensive-listening and course-production platform.
+- [FC Career Top](https://github.com/VeejaLiu/FC-Career-Top) — An EA FC Career Mode player growth tracker.
+- [Xiaowen AI](https://github.com/VeejaLiu/xiaowen-wechat-miniprogram) — A WeChat mini program for AI-generated tattoo designs.
+- [ScienceFictionCollection](https://github.com/VeejaLiu/ScienceFictionCollection) — A Chinese-language science fiction collection.
+<!--END_SECTION:public-projects-->
 
 
 <!-- Security scan triggered at 2026-09-05 07:37:51 -->
