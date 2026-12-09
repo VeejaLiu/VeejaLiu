@@ -66,10 +66,10 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 <!--START_SECTION:public-projects-->
 _Weekly hours are shown only when WakaTime links the project to a verified public repository._
 
-- [DuolinTing](https://github.com/VeejaLiu/duolinting) — An intensive-listening and course-production platform.
-- [FC Career Top](https://github.com/VeejaLiu/FC-Career-Top) — An EA FC Career Mode player growth tracker.
-- [Xiaowen AI](https://github.com/VeejaLiu/xiaowen-wechat-miniprogram) — A WeChat mini program for AI-generated tattoo designs.
-- [ScienceFictionCollection](https://github.com/VeejaLiu/ScienceFictionCollection) — A Chinese-language science fiction collection.
+- [duolinting](https://github.com/VeejaLiu/duolinting)
+- [FC-Career-Top](https://github.com/VeejaLiu/FC-Career-Top)
+- [xiaowen-wechat-miniprogram](https://github.com/VeejaLiu/xiaowen-wechat-miniprogram)
+- [ScienceFictionCollection](https://github.com/VeejaLiu/ScienceFictionCollection)
 <!--END_SECTION:public-projects-->
 
 
