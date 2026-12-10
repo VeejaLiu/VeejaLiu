@@ -3,9 +3,9 @@ I am a fool.
 ## Coding activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C190%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C190%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-670%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-672%20hrs%201%20min-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -13,37 +13,37 @@ I am a fool.
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C#                       22 hrs 54 mins      █████████░░░░░░░░░░░░░░░░   37.65 % 
-Other                    16 hrs 56 mins      ███████░░░░░░░░░░░░░░░░░░   27.85 % 
-Markdown                 9 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Python                   5 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-Unity3D Asset            2 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+C#                       19 hrs 28 mins      ██████████░░░░░░░░░░░░░░░   40.04 % 
+Other                    10 hrs 50 mins      ██████░░░░░░░░░░░░░░░░░░░   22.29 % 
+Markdown                 7 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
+Python                   5 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
+Unity3D Asset            1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
 
 🔥 Editors: 
-Codex Vscode             39 hrs 29 mins      ████████████████░░░░░░░░░   64.90 % 
-VS Code                  18 hrs 36 mins      ████████░░░░░░░░░░░░░░░░░   30.57 % 
-Antigravity Desktop      2 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
-Cursor                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+Codex Vscode             33 hrs 1 min        █████████████████░░░░░░░░   67.92 % 
+VS Code                  12 hrs 56 mins      ███████░░░░░░░░░░░░░░░░░░   26.61 % 
+Antigravity Desktop      2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
+Cursor                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 💻 Operating System: 
-Windows                  53 hrs 25 mins      ██████████████████████░░░   87.81 % 
-Mac                      7 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Windows                  42 hrs 3 mins       ██████████████████████░░░   86.49 % 
+Mac                      6 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 60 hrs 32 mins (99.5%)
+⏱ AI Coding Time: 48 hrs 20 mins (99.41%)
 
-✍️ 15,285 lines written by AI, 3 lines written by hand (99.98% AI-written)
+✍️ 15,245 lines written by AI, 3 lines written by hand (99.98% AI-written)
 
-🔤 69,728,735 Input Tokens, 8,936,944 Output Tokens
+🔤 59,783,134 Input Tokens, 7,322,699 Output Tokens
 
-💵 $1302.11 Estimated AI Cost This Week
+💵 $1186.79 Estimated AI Cost This Week
 
-🧠 160 AI Sessions, 936 AI Prompts
+🧠 134 AI Sessions, 699 AI Prompts
 
-GPT                      16,426 lines        █████████████████████████   99.87 % 
+GPT                      16,383 lines        █████████████████████████   99.87 % 
 Codex-Vscode             22 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -51,13 +51,13 @@ Opus                     0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.98% of written lines came from AI
-📝 Concise Prompter — average 313 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
+📝 Concise Prompter — average 308 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 05:28:36 UTC
+ Last Updated on 10/12/2026 21:56:58 UTC
 <!--END_SECTION:waka-->
 
 ### 🐱‍💻 Projects
