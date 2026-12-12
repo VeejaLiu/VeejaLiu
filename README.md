@@ -3,9 +3,9 @@ I am a fool.
 ## Coding activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C190%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C192%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-672%20hrs%201%20min-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-674%20hrs%204%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -13,51 +13,48 @@ I am a fool.
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C#                       19 hrs 28 mins      ██████████░░░░░░░░░░░░░░░   40.04 % 
-Other                    10 hrs 50 mins      ██████░░░░░░░░░░░░░░░░░░░   22.29 % 
-Markdown                 7 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-Python                   5 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
-Unity3D Asset            1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+C#                       15 hrs 54 mins      ██████████░░░░░░░░░░░░░░░   41.87 % 
+Other                    8 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
+Python                   5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Markdown                 4 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+Unity3D Asset            1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
 
 🔥 Editors: 
-Codex Vscode             33 hrs 1 min        █████████████████░░░░░░░░   67.92 % 
-VS Code                  12 hrs 56 mins      ███████░░░░░░░░░░░░░░░░░░   26.61 % 
-Antigravity Desktop      2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
-Cursor                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Codex Vscode             24 hrs 49 mins      ████████████████░░░░░░░░░   65.36 % 
+VS Code                  10 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   28.67 % 
+Antigravity Desktop      2 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+Cursor                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 
 💻 Operating System: 
-Windows                  42 hrs 3 mins       ██████████████████████░░░   86.49 % 
-Mac                      6 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Windows                  33 hrs 35 mins      ██████████████████████░░░   88.46 % 
+Mac                      4 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 48 hrs 20 mins (99.41%)
+⏱ AI Coding Time: 37 hrs 57 mins (99.95%)
 
-✍️ 15,245 lines written by AI, 3 lines written by hand (99.98% AI-written)
+✍️ 13,389 lines written by AI, 1 lines written by hand (99.99% AI-written)
 
-🔤 59,783,134 Input Tokens, 7,322,699 Output Tokens
+🔤 42,107,446 Input Tokens, 4,733,977 Output Tokens
 
-💵 $1186.79 Estimated AI Cost This Week
+💵 $402.60 Estimated AI Cost This Week
 
-🧠 134 AI Sessions, 699 AI Prompts
+🧠 90 AI Sessions, 531 AI Prompts
 
-GPT                      16,383 lines        █████████████████████████   99.87 % 
-Codex-Vscode             22 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
-Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      14,540 lines        █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.98% of written lines came from AI
-📝 Concise Prompter — average 308 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.02% of changed lines were hand-edited
+🤖 AI-Driven — 99.99% of written lines came from AI
+📝 Concise Prompter — average 319 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.01% of changed lines were hand-edited
 ```
 
 
- Last Updated on 11/12/2026 11:26:39 UTC
+ Last Updated on 12/12/2026 05:04:23 UTC
 <!--END_SECTION:waka-->
 
 ### 🐱‍💻 Projects
