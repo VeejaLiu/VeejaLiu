@@ -13,46 +13,46 @@ I am a fool.
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    8 hrs 13 mins       ███████████████████░░░░░░   76.42 % 
-C#                       1 hr 37 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-JSON                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
-Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
-Unity3D Asset            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Other                    5 hrs 9 mins        ████████████████████░░░░░   80.40 % 
+JSON                     29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+C#                       21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
+Unity3D Asset            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 
 🔥 Editors: 
-Codex Vscode             10 hrs 15 mins      ████████████████████████░   95.21 % 
-Antigravity Desktop      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
-VS Code                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Codex Vscode             5 hrs 55 mins       ███████████████████████░░   92.46 % 
+Antigravity Desktop      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+VS Code                  7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
 
 💻 Operating System: 
-Windows                  10 hrs 46 mins      █████████████████████████   100.00 % 
+Windows                  6 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 45 mins (99.98%)
+⏱ AI Coding Time: 6 hrs 24 mins (99.96%)
 
-✍️ 1,264 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,197 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,518,793 Input Tokens, 763,034 Output Tokens
+🔤 2,906,554 Input Tokens, 514,735 Output Tokens
 
-💵 $105.51 Estimated AI Cost This Week
+💵 $71.07 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 140 AI Prompts
+🧠 25 AI Sessions, 96 AI Prompts
 
-GPT                      1,379 lines         █████████████████████████   100.00 % 
+GPT                      1,306 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 313 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📝 Concise Prompter — average 372 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 16/12/2026 17:46:54 UTC
+ Last Updated on 16/12/2026 23:45:01 UTC
 <!--END_SECTION:waka-->
 
 ### 🐱‍💻 Projects
