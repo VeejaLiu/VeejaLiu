@@ -13,44 +13,42 @@ I am a fool.
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 54 mins       ███████████████░░░░░░░░░░   59.25 % 
-C#                       53 mins             █████░░░░░░░░░░░░░░░░░░░░   18.17 % 
-JSON                     43 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
-Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-Unity3D Asset            5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Other                    2 hrs 32 mins       ████████████████████████░   97.75 % 
+Python                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+C#                       0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🔥 Editors: 
-Codex Vscode             4 hrs 46 mins       ████████████████████████░   97.32 % 
-VS Code                  7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+Codex Vscode             2 hrs 29 mins       ████████████████████████░   95.80 % 
+VS Code                  6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
 
 💻 Operating System: 
-Windows                  4 hrs 54 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 54 mins (99.93%)
+⏱ AI Coding Time: 2 hrs 36 mins (99.86%)
 
-✍️ 1,709 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 2,031,249 Input Tokens, 413,668 Output Tokens
+🔤 621,966 Input Tokens, 129,284 Output Tokens
 
-💵 $40.48 Estimated AI Cost This Week
+💵 $28.36 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 76 AI Prompts
+🧠 11 AI Sessions, 49 AI Prompts
 
-GPT                      1,831 lines         █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 380 characters per prompt
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 419 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.33% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 14:39:37 UTC
+ Last Updated on 18/12/2026 19:28:19 UTC
 <!--END_SECTION:waka-->
 
 ### 🐱‍💻 Projects
