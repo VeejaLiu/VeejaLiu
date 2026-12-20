@@ -3,9 +3,9 @@ I am a fool.
 ## Coding activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C192%20hrs%2018%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C197%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-676%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-689%20hrs%203%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -13,23 +13,44 @@ I am a fool.
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    28 hrs 36 mins      █████████████████░░░░░░░░   68.55 % 
+Markdown                 6 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
+Bash                     1 hr 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 % 
+TypeScript               1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+CSS                      1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  38 hrs 13 mins      ███████████████████████░░   91.62 % 
+Codex Vscode             3 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      41 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 41 hrs 41 mins (99.93%)
+
+✍️ 222 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 19,900,406 Input Tokens, 3,126,373 Output Tokens
+
+💵 $991.45 Estimated AI Cost This Week
+
+🧠 107 AI Sessions, 699 AI Prompts
+
+GPT                      223 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 1,039 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 4.7% of changed lines were hand-edited
 ```
 
 
- Last Updated on 20/12/2026 19:00:59 UTC
+ Last Updated on 20/12/2026 23:02:43 UTC
 <!--END_SECTION:waka-->
 
 ### 🐱‍💻 Projects
