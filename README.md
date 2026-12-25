@@ -13,44 +13,44 @@ I am a fool.
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    20 hrs 1 min        █████████████████░░░░░░░░   69.51 % 
-Markdown                 3 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
-Bash                     1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
-TypeScript               1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
-Swift                    52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Other                    14 hrs 33 mins      █████████████████░░░░░░░░   67.84 % 
+Markdown                 2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
+Bash                     1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
+TypeScript               1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
+Swift                    52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
 
 🔥 Editors: 
-VS Code                  25 hrs 18 mins      ██████████████████████░░░   87.86 % 
-Codex Vscode             3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+VS Code                  17 hrs 58 mins      █████████████████████░░░░   83.71 % 
+Codex Vscode             3 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.29 % 
 
 💻 Operating System: 
-Mac                      28 hrs 48 mins      █████████████████████████   100.00 % 
+Mac                      21 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 46 mins (99.9%)
+⏱ AI Coding Time: 21 hrs 26 mins (99.87%)
 
-✍️ 110 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 108 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 13,632,007 Input Tokens, 2,243,890 Output Tokens
+🔤 11,961,375 Input Tokens, 2,008,063 Output Tokens
 
-💵 $696.76 Estimated AI Cost This Week
+💵 $639.35 Estimated AI Cost This Week
 
-🧠 74 AI Sessions, 520 AI Prompts
+🧠 56 AI Sessions, 397 AI Prompts
 
-GPT                      111 lines           █████████████████████████   100.00 % 
+GPT                      109 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 804 characters per prompt
+📄 Detailed Prompter — average 874 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 9.02% of changed lines were hand-edited
+🚀 High AI Trust — 9.17% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 18:21:26 UTC
+ Last Updated on 25/12/2026 23:17:05 UTC
 <!--END_SECTION:waka-->
 
 ### 🐱‍💻 Projects
